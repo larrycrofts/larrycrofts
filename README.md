@@ -6,7 +6,7 @@ write some bullshit on my [TREE](https://colormytree.me/2026/01JEVTC5MMBRXS84WQV
 
 <div align="center">
 
-<img src="https://i.postimg.cc/XvsMdXbq/macden.jpg" width="200">
+<img src="https://i.postimg.cc/nhFMmz5Y/it.png" width="250">
 </div>
 
 <div align="center">
