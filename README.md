@@ -1,7 +1,7 @@
 ‎ 
 ‎ <div align="center">
 
-write some bullshit on my [TREE](https://colormytree.me/2026/01JEVTC5MMBRXS84WQVKQQJDHC) 👀
+write some bullshit on my [TREE](https://colormytree.me/2026/01JEVTC5MMBRXS84WQVKQQJDHC) 
 </div>
 
 <div align="center">
@@ -12,7 +12,7 @@ write some bullshit on my [TREE](https://colormytree.me/2026/01JEVTC5MMBRXS84WQV
 <div align="center">
  ‎ 
  
- [rentry](https://rentry.co/groff)‎ ‎ ‎ ‎ ‎ ‎ ‎ [strawpage](https://offer.straw.page)‎‎‎‎ ‎ ‎ ‎ ‎ ‎ ‎ [atabook](https://mac.atabook.org/)‎‎‎‎
+ [rentry](https://rentry.co/temp)‎ ‎ ‎ ‎ ‎ ‎ ‎ [strawpage](https://offer.straw.page)‎‎‎‎ ‎ ‎ ‎ ‎ ‎ ‎ [atabook](https://mac.atabook.org/)‎‎‎‎
 </div>
 ‎ 
 ‎ 
