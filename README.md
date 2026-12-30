@@ -1,5 +1,8 @@
 ‎ 
-‎
+‎ <div align="center">
+
+remaking some stuff
+</div>
 
 <div align="center">
 
@@ -13,10 +16,7 @@
 </div>
 ‎ 
 ‎ 
-‎ <div align="center">
-
-remaking some stuff
-</div>
+‎
 ‎ 
 ‎ 
 ‎ 
